@@ -26,8 +26,8 @@
     "build": "yarn run clean && tsc"
   },
   "dependencies": {
+    "@helium/currency": "^0.0.32",
     "axios": "^0.19.2",
-    "bignumber.js": "^9.0.0",
     "camelcase-keys": "^6.2.2",
     "qs": "^6.9.3",
     "retry-axios": "^2.1.2"
