@@ -68,8 +68,7 @@ describe('sign', () => {
     const keypair = await Keypair.fromMnemonic(mnemonic)
     const message = 'the shark feeds at midnight'
     const signature = await keypair.sign(message)
-    const expectedSignature =
-      'NKGpxhYtcXdyFDDRbbY5KjY7r38R8q1ViBft85t4QcH/WrB2Mg9bg2RocfYy16YGcxjLLNSwTLOmfxsjwPWdBQ=='
+    const expectedSignature = 'NKGpxhYtcXdyFDDRbbY5KjY7r38R8q1ViBft85t4QcH/WrB2Mg9bg2RocfYy16YGcxjLLNSwTLOmfxsjwPWdBQ=='
     expect(Buffer.from(signature).toString('base64')).toBe(expectedSignature)
   })
 })

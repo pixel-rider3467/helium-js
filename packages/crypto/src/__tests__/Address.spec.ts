@@ -57,9 +57,8 @@ describe('unsupported key types', () => {
   })
 
   it('throws an error if initialized with an unsupported key type', async () => {
-    expect(() => {
-      new Address(0, MAINNET, 57, Buffer.from('some random public key'))
-    }).toThrow()
+    expect(() => new Address(0, MAINNET, 57, Buffer.from('some random public key')))
+      .toThrow()
   })
 })
 
@@ -86,9 +85,7 @@ describe('isValid', () => {
 describe('unsupported versions', () => {
   it('throws an error if b58 check encoded version is not 0', async () => {
     const { bob } = await usersFixture()
-    expect(() => {
-      new Address(1, MAINNET, ED25519_KEY_TYPE, bob.publicKey)
-    }).toThrow()
+    expect(() => new Address(1, MAINNET, ED25519_KEY_TYPE, bob.publicKey)).toThrow()
   })
 })
 
